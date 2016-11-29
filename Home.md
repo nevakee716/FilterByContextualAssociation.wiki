@@ -32,6 +32,7 @@ If we use the classic list, we would obtain this 👍
 To solve this situation, we need to use the layout filter by contextual Association, like this : 
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/3.png)
 and here is the result
+
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/2.png)
 
 ### Exemple 2
