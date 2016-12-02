@@ -56,6 +56,7 @@ By configuring Filter By Contextual Association like this :
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/4.png)
 We can display the MicroProcess that are present in the site and the ones not present in the site.
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/6.png)
+
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/7.png)
 Using custom display string, we can apply the style we want to our present and not present SubProcess and obtain this result
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/5.png)
