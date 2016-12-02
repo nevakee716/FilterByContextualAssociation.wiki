@@ -23,8 +23,9 @@ country associated with sites
 
 We want to display the following list :
 - country
-	- organisation
-		- sites
+  - organisation
+   - sites
+
 If we use the classic list, we would obtain this
 
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/1.png) 
