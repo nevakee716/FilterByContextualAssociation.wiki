@@ -54,7 +54,7 @@ We want to display
 And like exemple 1, some SubProcess are not present in some Sites. 
 By configuring Filter By Contextual Association like this : 
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/4.png)
-We can display the MicroProcess that are present in the site and the ones not present in the site.
+We can display the SubProcess whichare present in the site and the ones not present in the site.
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/6.png)
 
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/7.png)
