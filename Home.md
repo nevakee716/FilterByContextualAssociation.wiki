@@ -28,15 +28,15 @@ We want to display the following list :
 
 If we use the classic list, we would obtain this
 
-![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/1.png) 
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/1.png) 
 
 Here we can see a problem, cause S&E Europe contains cities from Belgium and France, so we have french cities under Belgium 
 
 To solve this situation, we need to use the layout filter by contextual Association, like this : 
-![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/3.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/3.png)
 and here is the result
 
-![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/2.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/2.png)
 
 ### Exemple 2
 Here with have the following metamodel
@@ -53,11 +53,11 @@ We want to display
 
 And like exemple 1, some SubProcess are not present in some Sites. 
 By configuring Filter By Contextual Association like this : 
-![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/4.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/4.jpg)
 We can display the SubProcess whichare present in the site and the ones not present in the site.
-![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/6.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/6.png)
 
-![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/7.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/7.png)
 Using custom display string, we can apply the style we want to our present and not present SubProcess and obtain this result
-![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/5.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/5.png)
 
