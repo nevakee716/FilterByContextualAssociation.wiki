@@ -50,6 +50,7 @@ We want to display
   - MacroProcess
     - BusinessProcess
       - SubProcess
+
 And like exemple 1, some SubProcess are not present in some Sites. 
 By configuring Filter By Contextual Association like this : 
 ![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/4.png)
