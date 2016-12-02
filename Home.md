@@ -24,7 +24,7 @@ country associated with sites
 We want to display the following list :
 - country
   - organisation
-   - sites
+    - sites
 
 If we use the classic list, we would obtain this
 
@@ -41,17 +41,20 @@ and here is the result
 ### Exemple 2
 Here with have the following metamodel
 Sites associated with MacroProcess
-MacroProcess with ProcessLvl2
-ProcessLvl2 associated with MicroProcess
-We also have Sites associated with MicroProcess
+MacroProcess with BusinessProcess
+BusinessProcess associated with SubProcess
+We also have Sites associated with SubProcess
 
 We want to display
 - Sites
-	- MacroProcess
-		- ProcessLvl2
-			- MicroProcess
-And like exemple 1, some Microprocess are not present in some Sites. 
+  - MacroProcess
+    - BusinessProcess
+      - SubProcess
+And like exemple 1, some SubProcess are not present in some Sites. 
 By configuring Filter By Contextual Association like this : 
+![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/4.png)
 We can display the MicroProcess that are present in the site and the ones not present in the site.
-Using custom display string, we can apply the style we want to our present and not present MicroProcess
+![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/6.png)
+Using custom display string, we can apply the style we want to our present and not present SubProcess
+![](https://github.com/nevakee716/FilterByContextualAssociation/blob/master/screen/5.png)
 
