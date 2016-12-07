@@ -61,3 +61,29 @@ We can display the SubProcess whichare present in the site and the ones not pres
 Using custom display string, we can apply the style we want to our present and not present SubProcess and obtain this result
 ![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/5.png)
 
+### Exemple 3
+Here with have the following metamodel
+Sites associated with Domains
+Domains with MacroProcess
+MacroProcess with BusinessProcess
+BusinessProcess associated with Application
+We also have Sites associated with BusinessProcess 
+We also have Sites associated with Application
+
+We want to display
+- Sites
+  - Domains 
+    - MacroProcess
+      - BusinessProcess
+        - Application
+
+And like exemple 1 and 2, some BusinessProcess and some Application are not present in some Sites. 
+
+By configuring Filter By Contextual Association like this : 
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/8.jpg)
+We can display BusinessProcess which are present in the site and the ones not present in the site and we can also add
+Application which are present in the site.
+You can add as many node as you want in filter in, filter out.
+
+**Be carefull the filter node should always be at the end **
+If you look at the exemple the node site_20131_294625913(Business Process - Sites) is after the node Business Process - Application
