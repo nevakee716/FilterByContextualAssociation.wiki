@@ -80,7 +80,7 @@ We want to display
 And like exemple 1 and 2, some BusinessProcess and some Application are not present in some Sites. 
 
 By configuring Filter By Contextual Association like this : 
-![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/8.jpg)
+![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/8.png)
 We can display BusinessProcess which are present in the site and the ones not present in the site and we can also add
 Application which are present in the site.
 You can add as many node as you want in filter in, filter out.
