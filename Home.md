@@ -1,5 +1,5 @@
-| **Name** | **Filter By Contextual Association** | **Version** | 1.0 |
-| --- | --- | --- | --- |
+| **Name** |  | **Status** | Stable | Work but need more test |Nightly |
+| **Filter By Contextual Association** | **Version** | 1.2 | 2.0 | 2.x |
 | **Updated by** | Mathias PFAUWADEL |
 
 ## Description 
