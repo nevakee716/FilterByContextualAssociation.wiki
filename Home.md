@@ -1,6 +1,7 @@
-| **Name** |  | **Status** | Stable | Work but need more test |Nightly |
-| **Filter By Contextual Association** | **Version** | 1.2 | 2.0 | 2.x |
-| **Updated by** | Mathias PFAUWADEL |
+| **Name** |  **Status** | Stable | Work but need more test | Nightly | **Updated by** |
+| --- | --- | --- | --- | --- | --- |
+| **Filter By Contextual Association** | **Version** | 1.2 | 2.0 | 2.x | Mathias PFAUWADEL |
+
 
 ## Description 
 Allow you to filter items on a node depending on a Contextual association with the first parent
