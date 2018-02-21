@@ -1,6 +1,6 @@
 | **Name** |  Version | **Updated by** |
 | --- | --- | --- |
-| **Filter By Contextual Association** | 1.2 | Mathias PFAUWADEL |
+| **Filter By Contextual Association** | 2.1 | Mathias PFAUWADEL |
 
 
 ## Description 
